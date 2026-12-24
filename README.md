@@ -39,27 +39,27 @@ Final-year Information Technology undergraduate focused on turning messy operati
 ### Tech Stack
 
 **Languages & Querying**  
-![Python](https://shields.io)
-![SQL](https://shields.io)
-![TypeScript](https://shields.io)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![TypeScript](img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
 **Data Science & Machine Learning**  
-![Pandas](https://shields.io)
-![Scikit-Learn](https://shields.io)
-![XGBoost](https://shields.io)
-![PyTorch](https://shields.io)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Scikit-Learn](img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=flat-square&logo=xgboost&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 
 **BI, Cloud & Developer Tools**  
-![Power BI](https://shields.io)
-![Tableau](https://shields.io)
-![AWS](https://shields.io)
-![Git](https://shields.io)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ---
 
 ### GitHub Activity
 
 <div align="center">
-  <img height="165" src="https://vercel.app" alt="GitHub Stats" />
-  <img height="165" src="https://vercel.app" alt="Top Languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=tailblazer24&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000" alt="GitHub Stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=tailblazer24&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000" alt="Top Languages" />
 </div>
