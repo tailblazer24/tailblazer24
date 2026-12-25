@@ -1,6 +1,16 @@
 <div align="center">
 
-<img src="assets/sakura-christmas-dashboard.gif" width="100%" alt="A winter-night Japanese street with cherry blossoms, Christmas lights and subtle data visualizations" />
+<div align="center">
+  <a href="https://www.pexels.com/photo/nighttime-cherry-blossom-street-in-kyoto-32654433/">
+    <img
+      src="https://images.pexels.com/photos/32654433/pexels-photo-32654433.jpeg?auto=compress&cs=tinysrgb&fit=crop&crop=bottom&h=500&w=1500"
+      width="100%"
+      alt="Kyoto cherry blossom street illuminated at night"
+    />
+  </a>
+  <sub>
+  </sub>
+</div>
 
 <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=900&color=F2A9C8&center=true&vCenter=true&width=780&height=48&lines=Product+%26+Data+Analytics;Turning+data+into+better+product+decisions;Pricing+%7C+Growth+%7C+Customer+Insights" alt="Animated role tagline" />
 
