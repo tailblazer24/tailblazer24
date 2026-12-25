@@ -35,24 +35,44 @@ My interests sit at the intersection of **Data Analytics, Product Thinking, Grow
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>GameSense</h3>
+    <td width="100%" valign="top">
+      <h3> GameSense</h3>
       <strong>Pricing & Demand Intelligence</strong>
-      <p>Exploring competitive pricing signals, demand patterns, and valuation trends. The project also experiments with predicting 30-day price drops using pricing, review-sentiment, and activity signals.</p>
+      <p>
+        Exploring competitive pricing signals, demand patterns,
+        and valuation trends. The project also experiments with
+        predicting 30-day price drops using pricing,
+        review-sentiment, and activity signals.
+      </p>
+      <strong>Focus:</strong> Pricing Intelligence · Demand Analytics · Predictive Modelling
+      <br/>
       <sub>Python · SQL · Scikit-learn · Analytics</sub>
     </td>
   </tr>
+</table>
+
+## Beyond the featured work
+
+<table>
   <tr>
     <td width="50%" valign="top">
-      <h3>AWS Cloud Research</h3>
+      <h3> AWS Cloud Research</h3>
       <strong>Cloud & Workflow Experiments</strong>
-      <p>Hands-on exploration of cloud infrastructure, serverless workflows, and practical cloud tooling through research and experimentation.</p>
+      <p>
+        Hands-on exploration of cloud infrastructure,
+        serverless workflows, and practical cloud tooling
+        through research and experimentation.
+      </p>
       <sub>AWS · Python · Linux</sub>
     </td>
     <td width="50%" valign="top">
-      <h3>🧩 What I want to build next</h3>
+      <h3> What I want to build next</h3>
       <strong>Decision-ready analytics products</strong>
-      <p>Dashboards and lightweight tools that connect user behaviour, business metrics, and clear product recommendations.</p>
+      <p>
+        Dashboards and lightweight tools that connect
+        user behaviour, business metrics, and clear
+        product recommendations.
+      </p>
       <sub>Product Analytics · Growth · BI · Experimentation</sub>
     </td>
   </tr>
